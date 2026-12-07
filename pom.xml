@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project
-    xmlns="http://maven.apache.org/POM/4.0.0" 
+    xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
-    
+
 	<modelVersion>4.0.0</modelVersion>
-    
+
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.0</version>
-		<relativePath/> <!-- lookup parent from repository -->        
+		<version>4.2.0</version>
+		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	
+
 	<groupId>de.eldecker.dhbw.spring</groupId>
 	<artifactId>sentimentanalyse</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-    
+
 	<name>Sentimentanalyse mit KI</name>
 	<description>Sentimentanalyse mit über REST angebundener KI</description>
     <inceptionYear>2026</inceptionYear>
-        
+
 	<properties>
-	
+
 		<java.version>21</java.version>
-		
+
 		<!--
 			Unit-Tests überspringen, weil es keine gibt und sonst der Maven-Prozess
 			blockiert, weil er auf Eingabe von STDIN wartet.
 		 -->
-		<maven.test.skip>true</maven.test.skip>		
-		
+		<maven.test.skip>true</maven.test.skip>
+
 	</properties>
-    
+
 	<dependencies>
-    
+
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>

@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 
 /**
- * Einstiegsklasse
+ * Einstiegspunkt.
  */
 @SpringBootApplication
 public class SentimentanalyseApplication {
