@@ -29,7 +29,7 @@ public class SentimentAnalyseService {
     		Führe eine Sentimentanalyse für den folgenden Nutzerkommentar durch.
     		Antworte ausschließlich mit gültigem JSON nach diesem Schema:
     		{
-    			"sentiment": "positiv|neutral|negativ",
+    			"sentiment" : "positiv|neutral|negativ",
     			"confidence": 0.0-1.0
     		}
     		Nutzerkommentar: {{kommentar}}
@@ -109,7 +109,9 @@ public class SentimentAnalyseService {
     										_restClient.post()
                                                        .uri( _restPfad )
                                                        .contentType( APPLICATION_JSON )
-													   .header( "Authorization", "Bearer " + _apiKey ) // wird von Docker Model Runner ignoriert
+													   .header( "Authorization"     , "Bearer " + _apiKey            ) // wird von Docker Model Runner ignoriert
+													   .header( "X-OpenRouter-Title", "Sentiment-Analyse"            ) 
+													   .header( "HTTP-Referer"      , "https://tinyurl.com/3uzvye5u" ) // Kurz-URL für GitHub-Repo der App													   
                                                        .body( chatAnfrage )
                                                        .retrieve()
                                                        .toEntity( String.class );
