@@ -11,9 +11,13 @@ Es wird das REST-API-Format von *OpenAI* verwendet.
 
 Standardmäßig wird eine lokale Instanz des [Docker Model Runner](https://docs.docker.com/ai/model-runner/)
 verwendet.
-Durch Eintrag der entsprechenden Konfigurationswerte in `application-gemini.properties` (v.a. API-Key)
-und Start der Anwendung mit dem Spring-Profil `gemini` (z.B. mit Skript `maven_start_gemini.bat`) kann
-die Anwendung auch gegen ein Google-Gemini-Modell ausgeführt werden.
+Durch Ausführung der App mit einem der folgenden Spring-Profile wird aber ein anderer KI-Provider verwendet:
+| Name Profil | Beschreibung
+| --- | --- |
+| `gemini`     | KI in Cloud von [Google AI Studio](https://aistudio.google.com), API-Key in Umgebungsvariable `GEMINI_API_KEY` muss gesetzt sein. |
+| `ollama`     | Lokale KI von [Ollama](https://ollama.com/) |
+| `openrouter` | KI in Cloud über [OpenRouter](https://openrouter.ai), API-Key in Umgebungsvariable `OPENROUTER_API_KEY` muss gesetzt sein. |
+
 
 <br>
 
