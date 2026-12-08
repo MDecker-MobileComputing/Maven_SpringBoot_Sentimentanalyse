@@ -8,6 +8,7 @@ on:
 jobs:
   job-fatjar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10     
     steps:
     - name: Git-Repo auschecken
       uses: actions/checkout@v7.0.1
